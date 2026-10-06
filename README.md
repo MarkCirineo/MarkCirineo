@@ -4,8 +4,7 @@ Full-stack developer building real products from idea to deployment. I care abou
 
 🛠️ `Vue` · `React` · `TypeScript` · `Node.js`
 
-🔭 Currently building **[TerraVia](https://terravia.app)**  
-👇 Check out my pinned projects below
+🔭 Usually tinkering on a few side projects at once. Check out my pinned repos below 👇
 
 ---
 
